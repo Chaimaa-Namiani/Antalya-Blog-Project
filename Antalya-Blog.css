@@ -102,28 +102,6 @@ nav .icon {
     color: #e8af45;
 }
 
-.span {
-    display: flex;
-    align-items: center;
-    gap: 38px;
-}
-
-nav span a {
-    display: inline-block;
-    padding: 5px 9px;
-    color: #222;
-    text-decoration: none;
-    font-size: 0.95rem;
-    font-weight: 600;
-    transition: background-color 0.25s ease, transform 0.25s ease;
-}
-
-nav span a:hover {
-    transform: translateY(-2px);
-    background-color: rgba(200, 198, 198, 0.3);
-    border-radius: 30px;
-}
-
 .Languages {
     font-weight: 700;
 }
